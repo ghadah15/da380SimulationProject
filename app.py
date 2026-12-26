@@ -1,4 +1,4 @@
-"""What-if tool for the manager of an outpatient clinic (DA 380 Campus Queue Lab, M4)."""
+
 import json
 from pathlib import Path
 import numpy as np, pandas as pd, streamlit as st
