@@ -1,0 +1,44 @@
+{
+ "features": [
+  "s1_early_pd",
+  "s1_h9_pd",
+  "s1_h10_pd",
+  "s1_h11_pd",
+  "s1_h12_pd",
+  "s1_h13_pd",
+  "s1_late_pd",
+  "s2_total_pd",
+  "demand",
+  "express"
+ ],
+ "report": {
+  "SL": {
+   "R2_unseen": 0.971,
+   "MAE_unseen": 3.2,
+   "MAE_unseen_mid_range": 3.5,
+   "n_train": 195,
+   "n_test": 65
+  },
+  "meanW": {
+   "R2_unseen": 0.973,
+   "MAE_unseen": 165.6,
+   "MAE_unseen_mid_range": 165.6,
+   "n_train": 195,
+   "n_test": 65
+  }
+ },
+ "spot_checks": {
+  "recommended plan": {
+   "metamodel_SL": 83.0,
+   "simulated_SL_100_days": 84.9
+  },
+  "recommended plan, +20% demand": {
+   "metamodel_SL": 47.7,
+   "simulated_SL_100_days": 44.5
+  },
+  "current plan": {
+   "metamodel_SL": 49.2,
+   "simulated_SL_100_days": 50.9
+  }
+ }
+}
